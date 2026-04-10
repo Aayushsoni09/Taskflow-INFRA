@@ -1,0 +1,32 @@
+# terraform/.gitignore
+#
+# NEVER commit these files — they contain secrets and machine-specific state.
+
+# State files — contain every resource ID and often plaintext secrets
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Lock file for providers (safe to commit, but optional)
+# .terraform.lock.hcl
+
+# Local terraform directory (downloaded providers — large, auto-generated)
+.terraform/
+
+# Variable files that might contain secrets
+*.tfvars.json
+*.auto.tfvars
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Override files (local developer overrides — never shared)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI config (contains credentials)
+.terraformrc
+terraform.rc
